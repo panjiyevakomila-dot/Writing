@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Task 2 — Ideas & Paraphrasing</title>
+<style>
+  :root {
+    --bg:#ffffff; --bg2:#f8f9fa; --bg3:#f0f7ff; --card:#ffffff;
+    --text:#1a1a2e; --sub:#555577;
+    --accent:#7209b7; --accent2:#560bad;
+    --green:#2d6a4f; --greenbg:#d8f3dc;
+    --red:#9b2335; --redbg:#ffe0e6;
+    --yellow:#7b5e00; --yellowbg:#fff3cd;
+    --border:#e4d4f4; --shadow:0 2px 12px rgba(114,9,183,0.08); --radius:12px;
+  }
+  [data-theme="dark"] {
+    --bg:#0f0f1a; --bg2:#1a1a2e; --bg3:#1e1230; --card:#1e1e30;
+    --text:#e8eaf6; --sub:#b39ddb;
+    --accent:#b388ff; --accent2:#d1a4ff;
+    --green:#74c69d; --greenbg:#1b4332;
+    --red:#f4a0ae; --redbg:#4a1c24;
+    --yellow:#ffd166; --yellowbg:#3d3000;
+    --border:#3a2550; --shadow:0 2px 12px rgba(0,0,0,.3);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;transition:.3s}
+
+  .header{background:var(--accent);color:#fff;padding:1.5rem 2rem;position:sticky;top:0;z-index:200;box-shadow:0 2px 16px rgba(114,9,183,.3)}
+  .header-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+  .header h1{font-size:1.4rem;font-weight:700}
+  .header p{font-size:.82rem;opacity:.9;margin-top:.2rem}
+  .btn-theme{background:rgba(255,255,255,.2);border:none;color:#fff;padding:.45rem 1rem;border-radius:20px;cursor:pointer;font-size:.88rem;transition:.3s}
+  .btn-theme:hover{background:rgba(255,255,255,.3)}
+
+  .nav{background:var(--bg2);border-bottom:1px solid var(--border);padding:.7rem 2rem;position:sticky;top:70px;z-index:190}
+  .nav-inner{max-width:1100px;margin:0 auto;display:flex;gap:.4rem;flex-wrap:wrap}
+  .nav-btn{background:var(--card);border:2px solid var(--border);color:var(--text);padding:.5rem 1rem;border-radius:8px;cursor:pointer;font-size:.82rem;font-weight:600;transition:.3s}
+  .nav-btn:hover,.nav-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+  .wrap{max-width:1100px;margin:0 auto;padding:2rem}
+  .section{display:none;animation:fadeIn .4s}
+  .section.active{display:block}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+  .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;margin-bottom:1.5rem;box-shadow:var(--shadow)}
+  .card-title{font-size:1.1rem;font-weight:700;color:var(--accent);margin-bottom:1rem;display:flex;align-items:center;gap:.5rem}
+
+  table{width:100%;border-collapse:collapse;margin:.75rem 0}
+  th{background:var(--accent);color:#fff;padding:.6rem 1rem;text-align:left;font-size:.88rem}
+  td{padding:.6rem 1rem;border-bottom:1px solid var(--border);font-size:.9rem}
+  tr:hover td{background:var(--bg2)}
+
+  .model-box{background:var(--bg3);border-left:4px solid var(--accent);padding:1.2rem;border-radius:8px;margin:.75rem 0;font-size:.94rem;line-height:1.9}
+  .green-box{background:var(--greenbg);border-left:4px solid var(--green);padding:1rem;border-radius:8px;margin:.75rem 0}
+  .green-box strong{color:var(--green)}
+  .red-box{background:var(--redbg);border-left:4px solid var(--red);padding:1rem;border-radius:8px;margin:.75rem 0}
+  .red-box strong{color:var(--red)}
+  .yellow-box{background:var(--yellowbg);border-left:4px solid #ffc107;padding:1rem;border-radius:8px;margin:.75rem 0}
+  .yellow-box strong{color:var(--yellow)}
+
+  .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.75rem;margin:.75rem 0}
+  .vcard{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:.9rem;border-top:3px solid var(--accent)}
+  .vcard strong{color:var(--accent);display:block;margin-bottom:.4rem;font-size:.82rem;text-transform:uppercase}
+  .vcard span{display:block;font-size:.88rem;padding:.18rem 0;border-bottom:1px solid var(--border)}
+  .vcard span:last-child{border:none}
+
+  .ex-header{background:var(--accent);color:#fff;padding:.7rem 1.2rem;border-radius:8px 8px 0 0;font-weight:700;font-size:.92rem;margin-top:1.2rem}
+  .ex-body{background:var(--bg2);border:1px solid var(--border);border-radius:0 0 8px 8px;padding:1.2rem;margin-bottom:1rem}
+  .ex-q{margin:.7rem 0;padding:.75rem;background:var(--card);border-radius:8px;border-left:3px solid var(--accent)}
+  .ex-q p{margin-bottom:.5rem;font-weight:600;font-size:.93rem}
+
+  input[type=text]{background:transparent;border:none;border-bottom:2px solid var(--accent);color:var(--text);padding:.2rem .4rem;font-size:.93rem;min-width:100px;outline:none;font-family:inherit}
+  input[type=text]:focus{border-color:var(--accent2)}
+
+  .opt-list{list-style:none;margin:.4rem 0}
+  .opt-list li{padding:.3rem .6rem;margin:.2rem 0;border-radius:6px;cursor:pointer;font-size:.9rem;border:1px solid var(--border);background:var(--card);transition:.2s}
+  .opt-list li:hover{border-color:var(--accent);background:var(--bg3)}
+  .opt-list li.correct{background:var(--greenbg);border-color:var(--green);color:var(--green)}
+  .opt-list li.wrong{background:var(--redbg);border-color:var(--red);color:var(--red)}
+
+  .btn-check{background:var(--accent);color:#fff;border:none;padding:.5rem 1.2rem;border-radius:8px;cursor:pointer;font-size:.88rem;font-weight:600;margin-top:.75rem;transition:.3s}
+  .btn-check:hover{background:var(--accent2)}
+
+  .feedback{margin-top:.75rem;padding:.75rem;border-radius:8px;font-weight:600;display:none}
+  .feedback.show{display:block}
+  .feedback.ok{background:var(--greenbg);color:var(--green)}
+  .feedback.bad{background:var(--redbg);color:var(--red)}
+
+  textarea.ans{width:100%;min-height:90px;padding:.75rem;border-radius:8px;border:2px solid var(--border);background:var(--bg2);color:var(--text);font-family:inherit;font-size:.91rem;resize:vertical;transition:.3s}
+  textarea.ans:focus{border-color:var(--accent);outline:none}
+
+  .btn-reveal{background:var(--bg2);color:var(--accent);border:2px solid var(--accent);padding:.45rem 1rem;border-radius:8px;cursor:pointer;font-size:.85rem;font-weight:600;margin-top:.5rem;transition:.3s}
+  .btn-reveal:hover{background:var(--accent);color:#fff}
+
+  .answer-reveal{display:none;background:var(--greenbg);border-left:4px solid var(--green);padding:.9rem;border-radius:8px;margin-top:.5rem;font-size:.91rem;line-height:1.7}
+  .answer-reveal.show{display:block}
+
+  .ord-row{display:flex;align-items:center;gap:.75rem;background:var(--card);padding:.75rem;border-radius:8px;border:1px solid var(--border);margin-bottom:.5rem}
+  .ord-row input{width:50px;padding:.3rem;border-radius:6px;border:2px solid var(--border);background:var(--bg2);color:var(--text);text-align:center;font-size:.95rem}
+
+  .topic-header{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:1rem 1.5rem;border-radius:12px 12px 0 0;margin-bottom:0}
+  .topic-body{background:var(--card);border:1px solid var(--border);border-radius:0 0 12px 12px;padding:1.5rem;margin-bottom:1.5rem}
+
+  .idea-btn{display:inline-block;padding:.4rem .9rem;margin:.25rem;border-radius:20px;background:var(--bg3);border:2px solid var(--border);color:var(--text);cursor:pointer;font-size:.85rem;font-weight:600;transition:.3s;user-select:none}
+  .idea-btn:hover{border-color:var(--accent);background:var(--accent);color:#fff}
+  .idea-btn.selected{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+  .bib-box{background:var(--bg2);border:1px dashed var(--border);border-radius:8px;padding:1rem;margin:.75rem 0;font-size:.88rem}
+  .bib-box strong{color:var(--accent);display:block;margin-bottom:.5rem}
+
+  .tag-for{background:#d8f3dc;color:#2d6a4f;border:1px solid #74c69d}
+  .tag-against{background:#ffe0e6;color:#9b2335;border:1px solid #f4a0ae}
+
+  .checklist{list-style:none}
+  .checklist li{padding:.5rem .75rem;margin:.3rem 0;background:var(--bg2);border-radius:8px;display:flex;align-items:start;gap:.6rem;font-size:.91rem}
+  .checklist li::before{content:"✓";color:var(--green);font-weight:700;flex-shrink:0;margin-top:.1rem}
+
+  .scroll-top{position:fixed;bottom:1.5rem;right:1.5rem;background:var(--accent);color:#fff;width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;font-size:1.2rem;display:none;box-shadow:var(--shadow);z-index:300;transition:.3s}
+  .scroll-top.show{display:flex;align-items:center;justify-content:center}
+  .scroll-top:hover{background:var(--accent2);transform:translateY(-3px)}
+
+  @media(max-width:700px){
+    .header-inner{flex-direction:column;gap:.75rem}
+    .wrap{padding:1rem}
+    .vgrid{grid-template-columns:1fr}
+    .header h1{font-size:1.15rem}
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <div>
+      <h1>💡 IELTS Task 2 — Paraphrasing & Brainstorming</h1>
+      <p>Learn to restate questions & generate ideas with confidence</p>
+    </div>
+    <button class="btn-theme" onclick="toggleTheme()">🌓 Theme</button>
+  </div>
+</div>
+
+<div class="nav">
+  <div class="nav-inner">
+    <button class="nav-btn active" onclick="show(0)">📖 How to Paraphrase</button>
+    <button class="nav-btn" onclick="show(1)">✏️ Paraphrase Practice</button>
+    <button class="nav-btn" onclick="show(2)">🧠 Topic: Technology</button>
+    <button class="nav-btn" onclick="show(3)">🏙️ Topic: Environment</button>
+    <button class="nav-btn" onclick="show(4)">🎓 Topic: Education</button>
+    <button class="nav-btn" onclick="show(5)">❤️ Topic: Health</button>
+    <button class="nav-btn" onclick="show(6)">🏛️ Topic: Government</button>
+  </div>
+</div>
+
+<div class="wrap">
+
+<!-- ══════════════════════════════ SECTION 0: HOW TO PARAPHRASE ══════════════════════════════ -->
+<div class="section active" id="s0">
+
+  <div class="card">
+    <div class="card-title">📖 What Is Paraphrasing?</div>
+    <p>Paraphrasing means restating the task question using <strong>different words</strong>. You must NOT copy the original sentence directly into your introduction.</p>
+    <div class="yellow-box" style="margin-top:1rem">
+      <strong>⚠️ Rule:</strong> Change at least 3–4 key words. Change the sentence structure if you can.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🔧 3 Tools for Paraphrasing</div>
+    <table>
+      <tr><th>Tool</th><th>What It Means</th><th>Example</th></tr>
+      <tr><td><strong>1. Synonym swap</strong></td><td>Replace words with similar meanings</td><td>children → young people | believe → argue | important → essential</td></tr>
+      <tr><td><strong>2. Structure change</strong></td><td>Reorder the sentence (e.g. active → passive)</td><td>"Many believe that..." → "It is widely believed that..."</td></tr>
+      <tr><td><strong>3. Noun ↔ Verb</strong></td><td>Turn a noun phrase into a verb phrase</td><td>"The rise of technology" → "As technology grows..."</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="card-title">📋 Master Synonym Bank</div>
+    <div class="vgrid">
+      <div class="vcard">
+        <strong>People</strong>
+        <span>people → individuals, citizens</span>
+        <span>children → the young, youngsters</span>
+        <span>teenagers → adolescents, youth</span>
+        <span>the elderly → senior citizens</span>
+        <span>workers → employees, the workforce</span>
+        <span>governments → authorities, policymakers</span>
+      </div>
+      <div class="vcard">
+        <strong>Verbs</strong>
+        <span>think → argue, claim, maintain</span>
+        <span>show → demonstrate, illustrate</span>
+        <span>cause → lead to, give rise to</span>
+        <span>help → benefit, assist, support</span>
+        <span>increase → rise, grow, expand</span>
+        <span>use → utilise, employ, apply</span>
+      </div>
+      <div class="vcard">
+        <strong>Topics</strong>
+        <span>technology → digital tools, innovation</span>
+        <span>education → schooling, learning</span>
+        <span>health → wellbeing, medical care</span>
+        <span>environment → ecology, the planet</span>
+        <span>money → funding, finances</span>
+        <span>society → the community, modern life</span>
+      </div>
+      <div class="vcard">
+        <strong>Adjectives</strong>
+        <span>important → vital, essential, crucial</span>
+        <span>good → beneficial, advantageous</span>
+        <span>bad → harmful, detrimental</span>
+        <span>big → significant, substantial</span>
+        <span>common → widespread, prevalent</span>
+        <span>modern → contemporary, current</span>
+      </div>
+      <div class="vcard">
+        <strong>Phrases</strong>
+        <span>nowadays → in today's world</span>
+        <span>more and more → a growing number</span>
+        <span>should → ought to, need to</span>
+        <span>because → due to, as a result of</span>
+        <span>although → despite, even though</span>
+        <span>first → primarily, initially</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">👁️ Worked Example</div>
+    <div class="yellow-box">
+      <strong>Original:</strong> "Many people think that children spend too much time on technology and this is harmful to their development."
+    </div>
+    <div class="model-box">
+      <strong>Step 1 — Identify key words:</strong><br>
+      Many people | think | children | spend too much time | technology | harmful | development
+    </div>
+    <div class="model-box">
+      <strong>Step 2 — Replace each key word:</strong><br>
+      Many people → <em>A growing number of individuals</em><br>
+      think → <em>argue / believe</em><br>
+      children → <em>the younger generation / young people</em><br>
+      spend too much time → <em>devote excessive time</em><br>
+      technology → <em>digital devices / screens</em><br>
+      harmful → <em>detrimental</em><br>
+      development → <em>personal growth / cognitive development</em>
+    </div>
+    <div class="green-box">
+      <strong>✅ Final Paraphrase:</strong> "A growing number of individuals argue that young people devote excessive time to digital devices, which is detrimental to their personal growth."
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════ SECTION 1: PARAPHRASE PRACTICE ══════════════════════════════ -->
+<div class="section" id="s1">
+
+  <!-- EX 1: MCQ SYNONYM -->
+  <div class="ex-header">✏️ Exercise 1 — Choose the Best Synonym</div>
+  <div class="ex-body">
+    <p style="margin-bottom:1rem;color:var(--sub)">Choose the most suitable academic synonym for the underlined word.</p>
+
+    <div class="ex-q" id="sy1">
+      <p>1. "Some <u>people</u> believe that..."</p>
+      <ul class="opt-list">
+        <li onclick="mcPick(this,'sy1',false)">A. guys</li>
+        <li onclick="mcPick(this,'sy1',true)">B. individuals</li>
+        <li onclick="mcPick(this,'sy1',false)">C. persons</li>
+      </ul>
+    </div>
+
+    <div class="ex-q" id="sy2">
+      <p>2. "This is <u>bad</u> for society."</p>
+      <ul class="opt-list">
+        <li onclick="mcPick(this,'sy2',false)">A. ugly</li>
+        <li onclick="mcPick(this,'sy2',true)">B. detrimental</li>
+        <li onclick="mcPick(this,'sy2',false)">C. not nice</li>
+      </ul>
+    </div>
+
+    <div class="ex-q" id="sy3">
+      <p>3. "More and more people are using the <u>internet</u> every day."</p>
+      <ul class="opt-list">
+        <li onclick="mcPick(this,'sy3',false)">A. wifi</li>
+        <li onclick="mcPick(this,'sy3',true)">B. digital technology</li>
+        <li onclick="mcPick(this,'sy3',false)">C. online stuff</li>
+      </ul>
+    </div>
+
+    <div class="ex-q" id="sy4">
+      <p>4. "Governments <u>should</u> take action."</p>
+      <ul class="opt-list">
+        <li onclick="mcPick(this,'sy4',false)">A. must to</li>
+        <li onclick="mcPick(this,'sy4',true)">B. ought to</li>
+        <li onclick="mcPick(this,'sy4',false)">C. have must</li>
+      </ul>
+    </div>
+
+    <div class="ex-q" id="sy5">
+      <p>5. "This problem is <u>important</u>."</p>
+      <ul class="opt-list">
+        <li onclick="mcPick(this,'sy5',false)">A. big</li>
+        <li onclick="mcPick(this,'sy5',false)">B. necessary</li>
+        <li onclick="mcPick(this,'sy5',true)">C. significant</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- EX 2: STRUCTURE CHANGE -->
+  <div class="ex-header">✏️ Exercise 2 — Active → Passive</div>
+  <div class="ex-body">
+    <p style="margin-bottom:1rem;color:var(--sub)">Rewrite each sentence changing "Many people believe/think/argue" to a passive structure.</p>
+
+    <div class="ex-q">
+      <p>1. "Many people believe that technology has improved education."</p>
+      <textarea class="ans" placeholder="It is widely ______ that..."></textarea>
+      <button class="btn-reveal" onclick="rev('ap1')">Show Answer</button>
+      <div class="answer-reveal" id="ap1">✅ "It is widely believed that technology has improved education."</div>
+    </div>
+
+    <div class="ex-q">
+      <p>2. "Some people argue that governments should invest more in healthcare."</p>
+      <textarea class="ans" placeholder="It is sometimes ______ that..."></textarea>
+      <button class="btn-reveal" onclick="rev('ap2')">Show Answer</button>
+      <div class="answer-reveal" id="ap2">✅ "It is sometimes argued that governments should invest more in healthcare."</div>
+    </div>
+
+    <div class="ex-q">
+      <p>3. "Many experts claim that social media causes mental health problems."</p>
+      <textarea class="ans" placeholder="It has been ______ that..."></textarea>
+      <button class="btn-reveal" onclick="rev('ap3')">Show Answer</button>
+      <div class="answer-reveal" id="ap3">✅ "It has been claimed that social media causes mental health problems."</div>
+    </div>
+  </div>
+
+  <!-- EX 3: SCRAMBLED INTRODUCTION -->
+  <div class="ex-header">✏️ Exercise 3 — Unscramble the Introduction</div>
+  <div class="ex-body">
+    <p style="margin-bottom:1rem;color:var(--sub)">Number these sentence chunks 1–5 to build a correct paraphrased introduction.</p>
+
+    <div class="yellow-box" style="margin-bottom:1rem">
+      <strong>Original task:</strong> "Some people think children should learn a foreign language at school from an early age. To what extent do you agree or disagree?"
+    </div>
+
+    <div class="ord-row"><input type="number" min="1" max="5" id="sc1" id="sc1"> <span>from an early age at school</span></div>
+    <div class="ord-row"><input type="number" min="1" max="5" id="sc2"> <span>I strongly agree with this view</span></div>
+    <div class="ord-row"><input type="number" min="1" max="5" id="sc3"> <span>It is widely argued that youngsters</span></div>
+    <div class="ord-row"><input type="number" min="1" max="5" id="sc4"> <span>because early language learning offers significant long-term advantages.</span></div>
+    <div class="ord-row"><input type="number" min="1" max="5" id="sc5"> <span>should be introduced to a second language</span></div>
+
+    <button class="btn-check" onclick="checkScramble()">Check Order</button>
+    <div class="feedback" id="scFb"></div>
+    <div class="green-box" style="margin-top:.75rem">
+      <strong>Final sentence should read:</strong> "It is widely argued that youngsters should be introduced to a second language from an early age at school. I strongly agree with this view because early language learning offers significant long-term advantages."
+    </div>
+  </div>
+
+  <!-- EX 4: GAP FILL PARAPHRASE -->
+  <div class="ex-header">✏️ Exercise 4 — Complete the Paraphrase</div>
+  <div class="ex-body">
+    <p style="margin-bottom:1rem;color:var(--sub)">Complete the paraphrase using ONE word per gap. A word bank is provided.</p>
+
+    <div class="ex-q">
+      <div class="yellow-box" style="margin-bottom:.75rem">
+        <strong>Original:</strong> "The number of cars on roads is increasing. What are the causes and what can be done to solve it?"
+      </div>
+      <div class="model-box" style="line-height:2.5">
+        <input type="text" id="gp1" placeholder="..."> congestion has become a <input type="text" id="gp2" placeholder="..."> concern in many cities worldwide.
+        This essay will <input type="text" id="gp3" placeholder="..."> the main <input type="text" id="gp4" placeholder="..."> behind this trend and <input type="text" id="gp5" placeholder="..."> possible remedies.
+      </div>
+      <button class="btn-check" onclick="checkGP1()">Check Answers</button>
+      <div class="feedback" id="gp1Fb"></div>
+      <div class="green-box" style="margin-top:.75rem">
+        <strong>Word bank:</strong> Traffic · growing / pressing · examine / explore · reasons / factors · suggest / propose
+      </div>
+    </div>
+
+    <div class="ex-q" style="margin-top:1rem">
+      <div class="yellow-box" style="margin-bottom:.75rem">
+        <strong>Original:</strong> "Many people believe that social media is harmful to young people. Do you agree or disagree?"
+      </div>
+      <div class="model-box" style="line-height:2.5">
+        It is widely <input type="text" id="gp6" placeholder="..."> that social networking <input type="text" id="gp7" placeholder="..."> has a <input type="text" id="gp8" placeholder="..."> impact on
+        the <input type="text" id="gp9" placeholder="..."> generation. I <input type="text" id="gp10" placeholder="..."> agree with this view for the reasons outlined below.
+      </div>
+      <button class="btn-check" onclick="checkGP2()">Check Answers</button>
+      <div class="feedback" id="gp2Fb"></div>
+      <div class="green-box" style="margin-top:.75rem">
+        <strong>Word bank:</strong> argued / claimed · technology / media · detrimental / negative · younger / current · strongly / largely
+      </div>
+    </div>
+  </div>
+
+  <!-- EX 5: FULL PARAPHRASE WRITING -->
+  <div class="ex-header">✏️ Exercise 5 — Paraphrase These Statements</div>
+  <div class="ex-body">
+    <p style="margin-bottom:1rem;color:var(--sub)">Paraphrase each statement in 1–2 sentences. Use the synonym bank from Section 1.</p>
+
+    <div class="ex-q">
+      <p>1. "Some people think university education should be free for everyone."</p>
+      <textarea class="ans" placeholder="It is sometimes argued that higher education..."></textarea>
+      <button class="btn-reveal" onclick="rev('fp1')">Show Sample</button>
+      <div class="answer-reveal" id="fp1">✅ "It is sometimes argued that higher education should be funded by the state and made available to all citizens at no cost."</div>
+    </div>
+
+    <div class="ex-q">
+      <p>2. "Governments should spend money on public transport rather than building new roads."</p>
+      <textarea class="ans" placeholder="It has been suggested that authorities..."></textarea>
+      <button class="btn-reveal" onclick="rev('fp2')">Show Sample</button>
+      <div class="answer-reveal" id="fp2">✅ "It has been suggested that authorities should allocate public funding to improving transit systems rather than expanding road infrastructure."</div>
+    </div>
+
+    <div class="ex-q">
+      <p>3. "Advertising aimed at children should be banned."</p>
+      <textarea class="ans" placeholder="There is a view that marketing..."></textarea>
+      <button class="btn-reveal" onclick="rev('fp3')">Show Sample</button>
+      <div class="answer-reveal" id="fp3">✅ "There is a view that marketing campaigns directed at young people should be prohibited by law."</div>
+    </div>
+
+    <div class="ex-q">
+      <p>4. "Air pollution in cities is getting worse. What are the causes and what measures can be taken?"</p>
+      <textarea class="ans" placeholder="Urban air quality has deteriorated..."></textarea>
+      <button class="btn-reveal" onclick="rev('fp4')">Show Sample</button>
+      <div class="answer-reveal" id="fp4">✅ "Urban air quality has deteriorated significantly in recent decades. This essay will explore the primary factors contributing to this problem and put forward potential solutions."</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════ SECTION 2: TECHNOLOGY ══════════════════════════════ -->
+<div class="section" id="s2">
+
+  <div class="topic-header">
+    <h2 style="font-size:1.2rem;font-weight:700">💻 Topic: Technology & Society</h2>
+    <p style="font-size:.85rem;opacity:.9;margin-top:.25rem">Learn the key ideas before you write</p>
+  </div>
+  <div class="topic-body">
+
+    <div class="bib-box">
+      <strong>📚 Background — Read This First</strong>
+      Technology has transformed nearly every aspect of modern life. In education, digital tools have made learning more interactive. In communication, social media connects billions globally. However, concerns are growing about screen addiction, privacy breaches, and job losses due to automation. The average person now spends over 6 hours a day on screens (Statista, 2023). Countries like Estonia have made digital literacy a compulsory school subject, showing technology's central role in future preparation.
+    </div>
+
+    <div class="card">
+      <div class="card-title">📝 Task Question</div>
+      <div class="yellow-box">
+        "Some people believe that technology has made people's lives easier. Others feel it has created new problems. Discuss both views and give your own opinion."
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">🧠 Choose Your Ideas — Click to select</div>
+      <p style="color:var(--sub);font-size:.88rem;margin-bottom:.75rem">Click the points that YOU agree with or want to use. Mix and match from both sides.</p>
+
+      <p style="font-weight:700;color:var(--green);margin-bottom:.4rem">✅ Arguments FOR technology making life easier:</p>
+      <div id="tech-for">
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Technology saves time (e.g. online banking, shopping)</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Improved communication — video calls connect families globally</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Access to information & education (e.g. YouTube, Coursera)</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Medical advances (AI diagnosis, remote surgery)</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Remote work increases flexibility and work-life balance</span>
+      </div>
+
+      <p style="font-weight:700;color:var(--red);margin:.75rem 0 .4rem">❌ Arguments AGAINST / Problems caused:</p>
+      <div id="tech-against">
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Screen addiction and shorter attention spans</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Privacy concerns — data collected without consent</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Job losses due to automation and AI</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Social isolation — less face-to-face interaction</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Cyberbullying and mental health damage, especially in teenagers</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">✅ Band 7+ Model Essay</div>
+      <div class="model-box">
+        <strong>Introduction:</strong><br>
+        It is widely argued that modern technology has made daily life considerably more convenient. However, others contend that it has simultaneously created new challenges that society is struggling to address. This essay will examine both perspectives before presenting my own viewpoint.
+      </div>
+      <div class="model-box">
+        <strong>Body 1 — Technology benefits:</strong><br>
+        Advocates of technology point to the dramatic improvements it has brought to communication and information access. Individuals can now connect with relatives on the other side of the world instantly and free of charge, something unimaginable a generation ago. Furthermore, online platforms such as Coursera and Khan Academy have democratised education, enabling people in remote areas to access world-class learning resources. These developments have undeniably improved quality of life for millions.
+      </div>
+      <div class="model-box">
+        <strong>Body 2 — Technology problems:</strong><br>
+        Nevertheless, technology has introduced significant concerns. The prevalence of smartphones has been linked to declining attention spans and rising rates of anxiety among young people, with studies indicating that teenagers who spend excessive time on social media report lower levels of happiness. Additionally, the automation of industries has displaced large numbers of workers, particularly in manufacturing, creating economic insecurity for many communities.
+      </div>
+      <div class="model-box">
+        <strong>Conclusion:</strong><br>
+        In conclusion, while I acknowledge that technology has generated genuine problems, I believe its overall contribution to human wellbeing has been positive. The key lies not in rejecting technological progress but in managing it responsibly through education, regulation, and thoughtful design.
+      </div>
+      <p style="color:var(--sub);font-size:.85rem;margin-top:.5rem"><em>275 words</em></p>
+    </div>
+
+    <!-- REBUILDING EXERCISES -->
+    <div class="ex-header">✏️ Rebuilding Exercise 1 — Paragraph Order</div>
+    <div class="ex-body">
+      <p style="margin-bottom:1rem;color:var(--sub)">Number the paragraphs in the correct order (1–4).</p>
+      <div class="ord-row"><input type="number" min="1" max="4" id="tr1"> <span>Nevertheless, technology has introduced significant concerns. The prevalence of smartphones has been linked to declining attention spans...</span></div>
+      <div class="ord-row"><input type="number" min="1" max="4" id="tr2"> <span>It is widely argued that modern technology has made daily life considerably more convenient. However, others contend that it has simultaneously created new challenges...</span></div>
+      <div class="ord-row"><input type="number" min="1" max="4" id="tr3"> <span>In conclusion, while I acknowledge that technology has generated genuine problems, I believe its overall contribution has been positive...</span></div>
+      <div class="ord-row"><input type="number" min="1" max="4" id="tr4"> <span>Advocates of technology point to the dramatic improvements it has brought to communication and information access...</span></div>
+      <button class="btn-check" onclick="checkOrder('tr1','tr2','tr3','tr4',2,1,4,3,'tFb')">Check Order</button>
+      <div class="feedback" id="tFb"></div>
+    </div>
+
+    <div class="ex-header">✏️ Rebuilding Exercise 2 — Gap Fill (Body 1)</div>
+    <div class="ex-body">
+      <div class="model-box" style="line-height:2.5">
+        <input type="text" id="tb1" placeholder="..."> of technology point to the dramatic improvements it has brought to
+        <input type="text" id="tb2" placeholder="..."> and information access. Individuals can now connect with relatives on the
+        other side of the world <input type="text" id="tb3" placeholder="..."> and free of charge. Furthermore, online
+        <input type="text" id="tb4" placeholder="..."> such as Coursera have <input type="text" id="tb5" placeholder="..."> education, enabling
+        people in remote areas to access world-class learning resources.
+      </div>
+      <button class="btn-check" onclick="checkTechGap()">Check Answers</button>
+      <div class="feedback" id="techGapFb"></div>
+      <div class="green-box" style="margin-top:.75rem"><strong>Word bank:</strong> Advocates · communication · instantly · platforms · democratised</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════ SECTION 3: ENVIRONMENT ══════════════════════════════ -->
+<div class="section" id="s3">
+
+  <div class="topic-header">
+    <h2 style="font-size:1.2rem;font-weight:700">🌿 Topic: Environment & Climate Change</h2>
+    <p style="font-size:.85rem;opacity:.9;margin-top:.25rem">Build your ideas before you write</p>
+  </div>
+  <div class="topic-body">
+
+    <div class="bib-box">
+      <strong>📚 Background — Read This First</strong>
+      Climate change is one of the most pressing issues of our time. Global temperatures have risen by 1.1°C since pre-industrial times (IPCC, 2023), causing extreme weather events, rising sea levels, and biodiversity loss. Industrial emissions, deforestation, and transportation are the primary causes. Many governments have signed the Paris Agreement to limit warming to 1.5°C, but progress is slow. Individuals can also contribute through lifestyle changes such as reducing meat consumption, using public transport, and cutting plastic waste.
+    </div>
+
+    <div class="card">
+      <div class="card-title">📝 Task Question</div>
+      <div class="yellow-box">
+        "Some people believe that individuals should take responsibility for protecting the environment. Others think it is the government's job. To what extent do you agree or disagree?"
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">🧠 Choose Your Ideas</div>
+      <p style="font-weight:700;color:var(--green);margin-bottom:.4rem">✅ Individual responsibility:</p>
+      <div>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Daily choices (recycling, diet, transport) add up collectively</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Consumer demand drives what companies produce</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Personal responsibility raises environmental awareness</span>
+      </div>
+      <p style="font-weight:700;color:var(--red);margin:.75rem 0 .4rem">✅ Government responsibility:</p>
+      <div>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Only governments can enforce environmental laws</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Corporations cause 70%+ of global emissions — regulation needed</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">International agreements require government-level cooperation</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Individual action alone cannot fix systemic problems</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">✅ Band 7+ Model Essay</div>
+      <div class="model-box">
+        <strong>Introduction:</strong><br>
+        The question of who bears primary responsibility for environmental protection — individuals or governments — has become increasingly relevant in today's world. I believe that while personal action is valuable, it is ultimately governments and large corporations that must take the lead in addressing this crisis.
+      </div>
+      <div class="model-box">
+        <strong>Body 1 — Why government responsibility is greater:</strong><br>
+        The most compelling argument for government leadership is that individual behaviour alone cannot address the scale of the problem. Research indicates that just 100 companies are responsible for over 70% of global emissions, meaning that no amount of personal recycling or dietary change will sufficiently offset this industrial pollution. Only governments possess the legal authority to impose emissions limits, invest in renewable energy infrastructure, and penalise corporations for environmental violations.
+      </div>
+      <div class="model-box">
+        <strong>Body 2 — Individual responsibility still matters:</strong><br>
+        Admittedly, personal choices do contribute meaningfully to environmental outcomes. Consumer demand for single-use plastics, cheap meat, and frequent air travel creates the market conditions that sustain polluting industries. If individuals reduced these behaviours collectively, companies would be compelled to adapt. Furthermore, personal environmental awareness strengthens public support for green policies, creating pressure on governments to act more boldly.
+      </div>
+      <div class="model-box">
+        <strong>Conclusion:</strong><br>
+        In conclusion, although individual responsibility plays a meaningful role, I maintain that governments must assume primary accountability for environmental protection. Systemic problems demand systemic solutions, and only policymakers have the tools and authority to implement them effectively.
+      </div>
+      <p style="color:var(--sub);font-size:.85rem;margin-top:.5rem"><em>252 words</em></p>
+    </div>
+
+    <div class="ex-header">✏️ Rebuilding Exercise 1 — Sentence Order (Body 1)</div>
+    <div class="ex-body">
+      <p style="margin-bottom:1rem;color:var(--sub)">Number these sentences 1–4 to rebuild Body Paragraph 1.</p>
+      <div class="ord-row"><input type="number" min="1" max="4" id="er1"> <span>Research indicates that just 100 companies are responsible for over 70% of global emissions.</span></div>
+      <div class="ord-row"><input type="number" min="1" max="4" id="er2"> <span>The most compelling argument for government leadership is that individual behaviour alone cannot address the scale of the problem.</span></div>
+      <div class="ord-row"><input type="number" min="1" max="4" id="er3"> <span>Only governments possess the legal authority to impose emissions limits and penalise corporations for violations.</span></div>
+      <div class="ord-row"><input type="number" min="1" max="4" id="er4"> <span>This means that no amount of personal recycling will sufficiently offset this industrial pollution.</span></div>
+      <button class="btn-check" onclick="checkOrder('er1','er2','er3','er4',2,1,4,3,'eFb')">Check Order</button>
+      <div class="feedback" id="eFb"></div>
+    </div>
+
+    <div class="ex-header">✏️ Rebuilding Exercise 2 — Gap Fill (Introduction)</div>
+    <div class="ex-body">
+      <div class="model-box" style="line-height:2.5">
+        The <input type="text" id="eg1" placeholder="..."> of who bears primary <input type="text" id="eg2" placeholder="..."> for environmental
+        protection has become increasingly <input type="text" id="eg3" placeholder="..."> in today's world. I believe that while personal
+        <input type="text" id="eg4" placeholder="..."> is valuable, it is ultimately <input type="text" id="eg5" placeholder="..."> that must take the lead.
+      </div>
+      <button class="btn-check" onclick="checkEnvGap()">Check Answers</button>
+      <div class="feedback" id="envGapFb"></div>
+      <div class="green-box" style="margin-top:.75rem"><strong>Word bank:</strong> question · responsibility · relevant · action · governments</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════ SECTION 4: EDUCATION ══════════════════════════════ -->
+<div class="section" id="s4">
+
+  <div class="topic-header">
+    <h2 style="font-size:1.2rem;font-weight:700">🎓 Topic: Education</h2>
+    <p style="font-size:.85rem;opacity:.9;margin-top:.25rem">Build your ideas before you write</p>
+  </div>
+  <div class="topic-body">
+
+    <div class="bib-box">
+      <strong>📚 Background — Read This First</strong>
+      Education is one of the most debated topics in IELTS. Key issues include: whether university should be free, whether technology should replace teachers, whether students should study practical vs. academic subjects, and the role of arts education. According to UNESCO (2022), 244 million children worldwide are out of school. Countries like Finland consistently top global education rankings by focusing on student wellbeing and teacher autonomy rather than standardised testing. The value of education is not just economic — it develops critical thinking, creativity, and citizenship.
+    </div>
+
+    <div class="card">
+      <div class="card-title">📝 Task Question</div>
+      <div class="yellow-box">
+        "Some people believe that schools should focus only on academic subjects. Others argue that schools should also teach practical life skills. To what extent do you agree or disagree?"
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">🧠 Choose Your Ideas</div>
+      <p style="font-weight:700;color:var(--green);margin-bottom:.4rem">✅ Life skills should be taught:</p>
+      <div>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Financial literacy — managing money, taxes, budgeting</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Mental health awareness and emotional intelligence</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Cooking, first aid, and independent living skills</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Prepares students for real adult life — not just exams</span>
+      </div>
+      <p style="font-weight:700;color:var(--red);margin:.75rem 0 .4rem">✅ Academic focus is equally important:</p>
+      <div>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Strong academic foundations are needed for university</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Life skills can be learned at home from parents</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Limited school time should be spent on core subjects</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">✅ Band 7+ Model Essay</div>
+      <div class="model-box">
+        <strong>Introduction:</strong><br>
+        There is ongoing debate about whether schools should limit their curriculum to academic disciplines or incorporate practical life skills. I strongly agree that both should be taught, as a well-rounded education prepares students for the full range of adult responsibilities.
+      </div>
+      <div class="model-box">
+        <strong>Body 1 — Why life skills are essential:</strong><br>
+        One of the most significant gaps in traditional education is the lack of preparation for everyday adult challenges. Many school leavers enter the world without the ability to manage a budget, pay taxes, or understand a tenancy agreement — skills that are fundamental to independent living. Countries such as the UK have begun introducing financial literacy modules into secondary schools, recognising that academic knowledge alone does not equip students for real life.
+      </div>
+      <div class="model-box">
+        <strong>Body 2 — Academic subjects remain vital:</strong><br>
+        This is not to say that academic subjects should be reduced. Strong foundations in mathematics, literacy, and science are essential for higher education and many career pathways. The solution, therefore, is not to replace academic content but to integrate life skills alongside it. Dedicating a small proportion of the weekly timetable — perhaps two or three hours — to practical skills would enrich the curriculum without compromising academic standards.
+      </div>
+      <div class="model-box">
+        <strong>Conclusion:</strong><br>
+        In conclusion, I believe schools have a responsibility to develop the whole person, not merely an academically proficient one. Combining rigorous subject teaching with practical life skill education produces graduates who are both intellectually capable and genuinely prepared for adulthood.
+      </div>
+      <p style="color:var(--sub);font-size:.85rem;margin-top:.5rem"><em>258 words</em></p>
+    </div>
+
+    <div class="ex-header">✏️ Rebuilding Exercise — Paragraph Scramble</div>
+    <div class="ex-body">
+      <p style="margin-bottom:1rem;color:var(--sub)">Number the paragraphs 1–4.</p>
+      <div class="ord-row"><input type="number" min="1" max="4" id="edR1"> <span>This is not to say that academic subjects should be reduced. Strong foundations in mathematics, literacy, and science are essential...</span></div>
+      <div class="ord-row"><input type="number" min="1" max="4" id="edR2"> <span>There is ongoing debate about whether schools should limit their curriculum to academic disciplines or incorporate practical life skills...</span></div>
+      <div class="ord-row"><input type="number" min="1" max="4" id="edR3"> <span>In conclusion, I believe schools have a responsibility to develop the whole person, not merely an academically proficient one...</span></div>
+      <div class="ord-row"><input type="number" min="1" max="4" id="edR4"> <span>One of the most significant gaps in traditional education is the lack of preparation for everyday adult challenges...</span></div>
+      <button class="btn-check" onclick="checkOrder('edR1','edR2','edR3','edR4',3,1,4,2,'edFb')">Check Order</button>
+      <div class="feedback" id="edFb"></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════ SECTION 5: HEALTH ══════════════════════════════ -->
+<div class="section" id="s5">
+
+  <div class="topic-header">
+    <h2 style="font-size:1.2rem;font-weight:700">❤️ Topic: Health & Lifestyle</h2>
+    <p style="font-size:.85rem;opacity:.9;margin-top:.25rem">Build your ideas before you write</p>
+  </div>
+  <div class="topic-body">
+
+    <div class="bib-box">
+      <strong>📚 Background — Read This First</strong>
+      Health is a central concern in modern societies. Globally, obesity rates have tripled since 1975 (WHO, 2023). Sedentary lifestyles, poor diet, stress, and insufficient sleep are major contributing factors. At the same time, mental health problems have risen sharply, with 1 in 8 people globally now living with a mental disorder (WHO, 2022). Governments debate whether healthcare should be free, how much to invest in prevention vs. treatment, and whether individuals are responsible for their own health choices.
+    </div>
+
+    <div class="card">
+      <div class="card-title">📝 Task Question</div>
+      <div class="yellow-box">
+        "The best way to improve public health is to encourage people to exercise more and eat better. To what extent do you agree or disagree?"
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">🧠 Choose Your Ideas</div>
+      <p style="font-weight:700;color:var(--green);margin-bottom:.4rem">✅ Agree — lifestyle changes are key:</p>
+      <div>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Exercise reduces risk of heart disease, diabetes, and depression</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Diet is the primary driver of obesity and related illness</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Preventative health reduces long-term costs for healthcare systems</span>
+      </div>
+      <p style="font-weight:700;color:var(--red);margin:.75rem 0 .4rem">❌ Disagree — other factors are equally important:</p>
+      <div>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Mental health requires therapy and medical treatment, not just exercise</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Poverty restricts access to healthy food and exercise facilities</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Genetic factors cause many diseases regardless of lifestyle</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Healthcare investment and medical research are also essential</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">✅ Band 7+ Model Essay</div>
+      <div class="model-box">
+        <strong>Introduction:</strong><br>
+        It is frequently suggested that improving public health is primarily a matter of encouraging healthier eating habits and regular physical activity. While I agree that lifestyle changes are important, I believe that this view is overly simplistic, as several other factors are equally critical to population health.
+      </div>
+      <div class="model-box">
+        <strong>Body 1 — Lifestyle is important but limited:</strong><br>
+        There is strong evidence that regular exercise and a balanced diet significantly reduce the risk of chronic illnesses such as heart disease, type 2 diabetes, and obesity. Public health campaigns promoting these behaviours have shown measurable results in some countries. For example, Finland's national diet programme in the 1970s successfully reduced cardiovascular disease rates by encouraging communities to switch from high-fat diets to more balanced ones.
+      </div>
+      <div class="model-box">
+        <strong>Body 2 — Other factors are equally essential:</strong><br>
+        However, focusing exclusively on diet and exercise overlooks several critical dimensions of public health. Mental illness, for instance, requires clinical intervention, not merely physical activity. Furthermore, poverty remains a profound barrier — families on low incomes frequently cannot afford nutritious food or gym memberships, meaning that health advice disproportionately benefits the already-privileged. Addressing public health effectively requires investment in mental health services, accessible healthcare, and tackling socioeconomic inequality.
+      </div>
+      <div class="model-box">
+        <strong>Conclusion:</strong><br>
+        In conclusion, while encouraging healthier lifestyles is undeniably valuable, it represents only one component of a comprehensive public health strategy. A truly effective approach must also address mental wellbeing, healthcare access, and the underlying social determinants of poor health.
+      </div>
+      <p style="color:var(--sub);font-size:.85rem;margin-top:.5rem"><em>262 words</em></p>
+    </div>
+
+    <div class="ex-header">✏️ Rebuilding Exercise — Gap Fill (Body 2)</div>
+    <div class="ex-body">
+      <div class="model-box" style="line-height:2.5">
+        However, focusing <input type="text" id="hg1" placeholder="..."> on diet and exercise overlooks several critical
+        <input type="text" id="hg2" placeholder="..."> of public health. Mental illness, for instance, requires clinical
+        <input type="text" id="hg3" placeholder="..."> , not merely physical activity. Furthermore, <input type="text" id="hg4" placeholder="..."> remains a
+        profound <input type="text" id="hg5" placeholder="..."> — families on low incomes frequently cannot afford nutritious food.
+      </div>
+      <button class="btn-check" onclick="checkHealthGap()">Check Answers</button>
+      <div class="feedback" id="healthGapFb"></div>
+      <div class="green-box" style="margin-top:.75rem"><strong>Word bank:</strong> exclusively · dimensions · intervention · poverty · barrier</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════════════════════ SECTION 6: GOVERNMENT ══════════════════════════════ -->
+<div class="section" id="s6">
+
+  <div class="topic-header">
+    <h2 style="font-size:1.2rem;font-weight:700">🏛️ Topic: Government & Society</h2>
+    <p style="font-size:.85rem;opacity:.9;margin-top:.25rem">Build your ideas before you write</p>
+  </div>
+  <div class="topic-body">
+
+    <div class="bib-box">
+      <strong>📚 Background — Read This First</strong>
+      Governments face difficult decisions about how to spend public money. Common areas of debate include: arts funding vs. science funding, healthcare vs. defence, and welfare spending vs. tax cuts. Public trust in government institutions has declined in many countries — only 38% of people globally say they trust their government (Edelman Trust Barometer, 2023). Issues of equality, immigration, welfare, and taxation are frequent IELTS topics that require a careful, balanced approach.
+    </div>
+
+    <div class="card">
+      <div class="card-title">📝 Task Question</div>
+      <div class="yellow-box">
+        "Some people think governments should spend money on arts and culture. Others argue this money should be spent on more important areas such as healthcare and education. To what extent do you agree or disagree?"
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">🧠 Choose Your Ideas</div>
+      <p style="font-weight:700;color:var(--green);margin-bottom:.4rem">✅ Fund arts and culture:</p>
+      <div>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Arts preserve national identity and cultural heritage</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Creative industries generate significant economic value (tourism, media)</span>
+        <span class="idea-btn tag-for" onclick="toggleIdea(this)">Arts improve mental health and community wellbeing</span>
+      </div>
+      <p style="font-weight:700;color:var(--red);margin:.75rem 0 .4rem">❌ Fund healthcare/education first:</p>
+      <div>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Healthcare and education are basic human rights — arts are not</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">In poor countries, survival needs must come before culture</span>
+        <span class="idea-btn tag-against" onclick="toggleIdea(this)">Arts can be privately funded through sponsorship and ticket sales</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">✅ Band 7+ Model Essay</div>
+      <div class="model-box">
+        <strong>Introduction:</strong><br>
+        There is considerable debate about whether public funds should support arts and culture or be directed towards more fundamental services such as healthcare and education. I partially agree that practical needs should take precedence, but I do not believe arts funding should be eliminated entirely.
+      </div>
+      <div class="model-box">
+        <strong>Body 1 — Healthcare and education come first:</strong><br>
+        It is difficult to argue that a government facing inadequate hospitals or overcrowded schools should prioritise arts funding. Access to quality healthcare and education are widely regarded as fundamental human rights, and their absence has far-reaching consequences for economic productivity and social mobility. In lower-income countries especially, the pressing nature of these needs leaves little justification for significant arts spending.
+      </div>
+      <div class="model-box">
+        <strong>Body 2 — Arts still deserve support:</strong><br>
+        Nevertheless, arts and culture should not be dismissed as a luxury. Cultural institutions such as museums, theatres, and music programmes contribute substantially to national identity and attract tourism revenue. Moreover, the creative industries — film, design, architecture — are among the fastest-growing economic sectors in developed nations. Admittedly, popular art forms can attract private sponsorship, but niche and traditional arts often lack commercial viability and would disappear without state support.
+      </div>
+      <div class="model-box">
+        <strong>Conclusion:</strong><br>
+        In conclusion, while healthcare and education must remain the primary focus of government spending, a complete withdrawal of arts funding would impoverish societies culturally and economically. A balanced approach, prioritising essential services while preserving support for non-commercial cultural activity, is the most sensible solution.
+      </div>
+      <p style="color:var(--sub);font-size:.85rem;margin-top:.5rem"><em>258 words</em></p>
+    </div>
+
+    <div class="ex-header">✏️ Rebuilding Exercise 1 — Paragraph Order</div>
+    <div class="ex-body">
+      <p style="margin-bottom:1rem;color:var(--sub)">Number these paragraphs 1–4.</p>
+      <div class="ord-row"><input type="number" min="1" max="4" id="gv1"> <span>Nevertheless, arts and culture should not be dismissed as a luxury. Cultural institutions such as museums and theatres contribute substantially to national identity...</span></div>
+      <div class="ord-row"><input type="number" min="1" max="4" id="gv2"> <span>There is considerable debate about whether public funds should support arts and culture or be directed towards more fundamental services...</span></div>
+      <div class="ord-row"><input type="number" min="1" max="4" id="gv3"> <span>In conclusion, while healthcare and education must remain the primary focus, a complete withdrawal of arts funding would impoverish societies...</span></div>
+      <div class="ord-row"><input type="number" min="1" max="4" id="gv4"> <span>It is difficult to argue that a government facing inadequate hospitals should prioritise arts funding...</span></div>
+      <button class="btn-check" onclick="checkOrder('gv1','gv2','gv3','gv4',3,1,4,2,'gvFb')">Check Order</button>
+      <div class="feedback" id="gvFb"></div>
+    </div>
+
+    <div class="ex-header">✏️ Rebuilding Exercise 2 — Write Your Own Full Essay</div>
+    <div class="ex-body">
+      <div class="yellow-box" style="margin-bottom:1rem">
+        Using the ideas you selected above, write your own full essay (250–280 words) on the Government question. Use the model as a guide but write in your own words.
+      </div>
+      <textarea class="ans" style="min-height:240px;" placeholder="Introduction:&#10;&#10;Body 1:&#10;&#10;Body 2:&#10;&#10;Conclusion:"></textarea>
+      <button class="btn-reveal" onclick="rev('gvModel')">Show Model Essay Again</button>
+      <div class="answer-reveal" id="gvModel">
+        ✅ <strong>Model (recheck your essay against this):</strong><br><br>
+        <em>Introduction:</em> There is considerable debate about whether public funds should support arts and culture or be directed towards more fundamental services such as healthcare and education. I partially agree that practical needs should take precedence, but I do not believe arts funding should be eliminated entirely.<br><br>
+        <em>Body 1:</em> It is difficult to argue that a government facing inadequate hospitals or overcrowded schools should prioritise arts funding. Access to quality healthcare and education are widely regarded as fundamental human rights...<br><br>
+        <em>Body 2:</em> Nevertheless, arts and culture should not be dismissed as a luxury. Cultural institutions such as museums, theatres, and music programmes contribute substantially to national identity and attract tourism revenue...<br><br>
+        <em>Conclusion:</em> In conclusion, while healthcare and education must remain the primary focus of government spending, a complete withdrawal of arts funding would impoverish societies culturally and economically.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</div><!-- end wrap -->
+<button class="scroll-top" id="scrollBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  function toggleTheme(){
+    const h=document.documentElement;
+    const t=h.getAttribute('data-theme')==='dark'?'light':'dark';
+    h.setAttribute('data-theme',t);
+    localStorage.setItem('ielts-bs-theme',t);
+  }
+  const saved=localStorage.getItem('ielts-bs-theme')||'light';
+  document.documentElement.setAttribute('data-theme',saved);
+
+  function show(i){
+    document.querySelectorAll('.section').forEach((s,j)=>s.classList.toggle('active',i===j));
+    document.querySelectorAll('.nav-btn').forEach((b,j)=>b.classList.toggle('active',i===j));
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+
+  window.addEventListener('scroll',()=>{
+    document.getElementById('scrollBtn').classList.toggle('show',window.scrollY>300);
+  });
+
+  function mcPick(el,id,correct){
+    const q=document.getElementById(id);
+    q.querySelectorAll('li').forEach(li=>li.style.pointerEvents='none');
+    el.classList.add(correct?'correct':'wrong');
+    if(!correct){
+      q.querySelectorAll('li').forEach(li=>{
+        if(li.getAttribute('onclick')&&li.getAttribute('onclick').includes(',true)'))
+          li.classList.add('correct');
+      });
+    }
+  }
+
+  function toggleIdea(el){ el.classList.toggle('selected'); }
+
+  function rev(id){ document.getElementById(id).classList.toggle('show'); }
+
+  function checkScramble(){
+    const correct={sc1:3,sc2:4,sc3:1,sc4:5,sc5:2};
+    let sc=0;
+    Object.keys(correct).forEach(id=>{
+      const v=parseInt(document.getElementById(id).value);
+      const ok=v===correct[id];
+      document.getElementById(id).style.borderColor=ok?'var(--green)':'var(--red)';
+      if(ok)sc++;
+    });
+    const fb=document.getElementById('scFb');
+    fb.className='feedback show '+(sc===5?'ok':'bad');
+    fb.textContent=sc===5?'✅ Perfect order!':'Correct: 1→"It is widely argued", 2→"should be introduced", 3→"from an early age", 4→"I strongly agree", 5→"because early learning..."';
+  }
+
+  function checkGP1(){
+    const a=[
+      {id:'gp1',ok:['traffic']},
+      {id:'gp2',ok:['growing','pressing','significant','serious']},
+      {id:'gp3',ok:['examine','explore','analyse','discuss']},
+      {id:'gp4',ok:['reasons','factors','causes']},
+      {id:'gp5',ok:['suggest','propose','offer','put forward']}
+    ];
+    let sc=0;
+    a.forEach(x=>{
+      const v=(document.getElementById(x.id).value||'').trim().toLowerCase();
+      const ok=x.ok.includes(v);
+      document.getElementById(x.id).style.borderColor=ok?'var(--green)':'var(--red)';
+      if(ok)sc++;
+    });
+    const fb=document.getElementById('gp1Fb');
+    fb.className='feedback show '+(sc===5?'ok':'bad');
+    fb.textContent=sc===5?'✅ All correct!':`${sc}/5 correct. Check the word bank.`;
+  }
+
+  function checkGP2(){
+    const a=[
+      {id:'gp6',ok:['argued','claimed','suggested']},
+      {id:'gp7',ok:['technology','media','platforms']},
+      {id:'gp8',ok:['detrimental','negative','harmful']},
+      {id:'gp9',ok:['younger','current']},
+      {id:'gp10',ok:['strongly','largely','firmly','completely']}
+    ];
+    let sc=0;
+    a.forEach(x=>{
+      const v=(document.getElementById(x.id).value||'').trim().toLowerCase();
+      const ok=x.ok.includes(v);
+      document.getElementById(x.id).style.borderColor=ok?'var(--green)':'var(--red)';
+      if(ok)sc++;
+    });
+    const fb=document.getElementById('gp2Fb');
+    fb.className='feedback show '+(sc===5?'ok':'bad');
+    fb.textContent=sc===5?'✅ All correct!':`${sc}/5 correct. Check the word bank.`;
+  }
+
+  function checkOrder(id1,id2,id3,id4,c1,c2,c3,c4,fbId){
+    const pairs=[[id1,c1],[id2,c2],[id3,c3],[id4,c4]];
+    let sc=0;
+    pairs.forEach(([id,c])=>{
+      const v=parseInt(document.getElementById(id).value);
+      const ok=v===c;
+      document.getElementById(id).style.borderColor=ok?'var(--green)':'var(--red)';
+      if(ok)sc++;
+    });
+    const fb=document.getElementById(fbId);
+    fb.className='feedback show '+(sc===4?'ok':'bad');
+    fb.textContent=sc===4?'✅ Perfect paragraph order!':
+      `${sc}/4 correct. Order should be: Introduction → Body 1 → Body 2 → Conclusion`;
+  }
+
+  function checkTechGap(){
+    const a=[
+      {id:'tb1',ok:['advocates']},
+      {id:'tb2',ok:['communication']},
+      {id:'tb3',ok:['instantly']},
+      {id:'tb4',ok:['platforms']},
+      {id:'tb5',ok:['democratised','democratized']}
+    ];
+    let sc=0;
+    a.forEach(x=>{
+      const v=(document.getElementById(x.id).value||'').trim().toLowerCase();
+      const ok=x.ok.includes(v);
+      document.getElementById(x.id).style.borderColor=ok?'var(--green)':'var(--red)';
+      if(ok)sc++;
+    });
+    const fb=document.getElementById('techGapFb');
+    fb.className='feedback show '+(sc===5?'ok':'bad');
+    fb.textContent=sc===5?'✅ All correct!':`${sc}/5 correct. Check the word bank.`;
+  }
+
+  function checkEnvGap(){
+    const a=[
+      {id:'eg1',ok:['question']},
+      {id:'eg2',ok:['responsibility']},
+      {id:'eg3',ok:['relevant']},
+      {id:'eg4',ok:['action']},
+      {id:'eg5',ok:['governments']}
+    ];
+    let sc=0;
+    a.forEach(x=>{
+      const v=(document.getElementById(x.id).value||'').trim().toLowerCase();
+      const ok=x.ok.includes(v);
+      document.getElementById(x.id).style.borderColor=ok?'var(--green)':'var(--red)';
+      if(ok)sc++;
+    });
+    const fb=document.getElementById('envGapFb');
+    fb.className='feedback show '+(sc===5?'ok':'bad');
+    fb.textContent=sc===5?'✅ All correct!':`${sc}/5 correct. Check the word bank.`;
+  }
+
+  function checkHealthGap(){
+    const a=[
+      {id:'hg1',ok:['exclusively','solely','only']},
+      {id:'hg2',ok:['dimensions','aspects','components']},
+      {id:'hg3',ok:['intervention']},
+      {id:'hg4',ok:['poverty']},
+      {id:'hg5',ok:['barrier','obstacle']}
+    ];
+    let sc=0;
+    a.forEach(x=>{
+      const v=(document.getElementById(x.id).value||'').trim().toLowerCase();
+      const ok=x.ok.includes(v);
+      document.getElementById(x.id).style.borderColor=ok?'var(--green)':'var(--red)';
+      if(ok)sc++;
+    });
+    const fb=document.getElementById('healthGapFb');
+    fb.className='feedback show '+(sc===5?'ok':'bad');
+    fb.textContent=sc===5?'✅ All correct!':`${sc}/5 correct. Check the word bank.`;
+  }
+</script>
+</body>
+</html>
